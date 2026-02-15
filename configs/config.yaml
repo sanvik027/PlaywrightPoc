@@ -1,0 +1,11 @@
+browser: chromium
+headless: false
+slow_mo: 0
+viewport:
+  width: 1280
+  height: 720
+trace: on
+video: retain-on-failure
+screenshot: only-on-failure
+base_url: "https://www.saucedemo.com/"
+

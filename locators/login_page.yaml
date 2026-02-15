@@ -1,0 +1,4 @@
+username_input: "#user-name"
+password_input: "#password"
+login_button: "#login-button"
+error_message: "h3[data-test='error']"
